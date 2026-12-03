@@ -40,6 +40,10 @@
 | {{ youtube_thumbnail("qLeTIZeIiPo") }} | 2026/08/17 | オンライン線香花火 | みんなと線香花火をして癒されたい💭 | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12441777) |
 | {{ youtube_thumbnail("SeoGX-qidzA") }} | 2026/08/29 | 利用規約に同意したい | 罰ゲームマシュマロ募集で届いたことをするぞ！ | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12505874) |
 | {{ youtube_thumbnail("XZCixUGQItE") }} | 2026/11/09 | 妹に運転を教える | 私の運転知識、全て伝授します！！！ | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12908797) |
+| {{ youtube_thumbnail("sdk2gRmNrgQ") }} | 2026/11/20 | ファミレスを享受せよ | ファミレスとは人生に必要不可欠なもの。 |  |
+| {{ youtube_thumbnail("KTg74HRbGdI") }} | 2026/11/21 | めっちゃカメレオン | 【視聴者参加型】みんなのこと、見つけに行くよ✌ | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12968982) |
+| {{ youtube_thumbnail("8KOsstTZGQo") }} | 2026/11/30 | 気のせいすぎるＲＰＧ | この世界は全て気のせいなのかもしれない……のかもしれない。 | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13023127) |
+| {{ youtube_thumbnail("HkWiq1ycYWc") }} | 2026/12/02 | デスゲームの報告書 | しっかりきっちり報告いたします✨ | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13040846) |
 
 ## 切り抜き・関連ポスト
 
@@ -58,3 +62,7 @@
 #### gogh スクリーンショット
 
 {{ twitter("https://x.com/lemonmon017/status/2011718714975232016") }}
+
+#### 【めっちゃカメレオン】鬼の落描き再現
+
+{{ twitter("https://x.com/lemonmon017/status/2124115055184945181") }}
