@@ -2,8 +2,8 @@
 
 {{ thumbnail_notice() }}
 
-- 19回
-- 2026/08/18 ～
+- 全21回
+- 2026/08/18 ～ 2026/11/28
 
 [:simple-youtube: 再生リスト](https://www.youtube.com/playlist?list=PLJoVVs8xoQ30){ .md-button }
 
@@ -33,3 +33,5 @@
 | 17 | {{ youtube_thumbnail("SJqCqyAE7i8") }} | 2026/11/12 | 私…なのか……？※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12923397) |
 | 18 | {{ youtube_thumbnail("gNG5-Ov8NRI") }} | 2026/11/17 | 伝えたいことは後回しにしてはいけない。※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12948820) |
 | 19 | {{ youtube_thumbnail("P4J4n-eu4xw") }} | 2026/11/18 | どうして！どうして！！どうして！！！※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12954025) |
+| 20 | {{ youtube_thumbnail("tQ5y2lS_s_A") }} | 2026/11/25 | 決着をつけにいく。※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12990292) |
+| 21 | {{ youtube_thumbnail("nA7BfsxDCKc") }} | 2026/11/28 | 最終回（かもしれない）※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13007577) |
