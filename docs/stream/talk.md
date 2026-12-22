@@ -8,7 +8,7 @@
 
 | サムネイル | 配信日 | タイトル | 日記 |
 |:----------:|--------|----------|:----:|
-| {{ youtube_thumbnail("-NNjmEZ8d2w") }} | 2025/08/02 | 【初配信】はじめまして！れもんと申します🍋<br><span class="content-sub">・レモンサワー・自己紹介・ママとパパ紹介・好きな食べ物・美少女ゲーム・お酒</span> |  |
+| 非公開 | 2025/08/02 | 【初配信】はじめまして！れもんと申します🍋（現在非公開）<br><span class="content-sub">・レモンサワー・自己紹介・ママとパパ紹介・好きな食べ物・美少女ゲーム・お酒</span> |  |
 | {{ youtube_thumbnail("-jP1UWz_vj0") }} | 2025/09/02 | 【1か月記念雑談】1か月経ちました！苗字が決まるらしい！？！？<br><span class="content-sub">・苗字候補紹介・X投票で苗字バトル・やりたいこと</span> | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/10507550) |
 | {{ youtube_thumbnail("eI4SJsuo50k") }} | 2026/02/02 | 【活動半年記念配信】半年が経ちました🍋キービジュ公開＆告知もあるらしい！！！<br><span class="content-sub">・新ロゴお披露目・キービジュアル公開・ハッシュタグ整理・初グッズ（アクスタ）告知・在庫バトル！・いつもコメントありがとう</span> | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/11347086) |
 | {{ youtube_thumbnail("n_3H8kS8gTA") }} | 2026/08/02 | 【1周年記念配信】みんなのおかげでここまで来れました🍋<br><span class="content-sub">・シャンパンで乾杯・初のスタジオ収録・お酒のいれもん（豆色紙おまけ・当たり入り）・グッズは全部れもんさんイラスト・1年の振り返り・2年目の抱負（登録者500人と収益化目標）</span> | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12361433) |

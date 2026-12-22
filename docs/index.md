@@ -37,9 +37,6 @@
 
 [:simple-youtube: 河琴れもんが分かるリスト！](https://www.youtube.com/playlist?list=PLRHbwk3CqRbAEkXI05lQcd73P4PisTu0b){ .md-button }
 
-#### 【初配信】はじめまして！れもんと申します🍋
-{{ youtube("https://www.youtube.com/watch?v=-NNjmEZ8d2w") }}
-
 #### 【苗字決め】八百長疑惑？れもんの苗字が決まるまで
 元動画: [【1か月記念雑談】1か月経ちました！苗字が決まるらしい！？！？](https://www.youtube.com/live/-jP1UWz_vj0)
 {{ youtube("https://www.youtube.com/watch?v=zJ3ddHYkMUU") }}
