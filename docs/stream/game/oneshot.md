@@ -44,12 +44,18 @@
 | {{ youtube_thumbnail("KTg74HRbGdI") }} | 2026/11/21 | めっちゃカメレオン | 【視聴者参加型】みんなのこと、見つけに行くよ✌ | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/12968982) |
 | {{ youtube_thumbnail("8KOsstTZGQo") }} | 2026/11/30 | 気のせいすぎるＲＰＧ | この世界は全て気のせいなのかもしれない……のかもしれない。 | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13023127) |
 | {{ youtube_thumbnail("HkWiq1ycYWc") }} | 2026/12/02 | デスゲームの報告書 | しっかりきっちり報告いたします✨ | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13040846) |
+| {{ youtube_thumbnail("IgdSOEXtAxI") }} | 2026/12/04 | gogh | 冬だけど海辺の作業スペースを作ろうよ🏝️ | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13051012) |
+| {{ youtube_thumbnail("J_UEWHNh4qs") }} | 2026/12/18 | PUKEY GODDESS SHOT TRICK | お酒！大好きです！無限に飲めます！（大嘘）※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13122516) |
 
 ## 切り抜き・関連ポスト
 
 #### 【雀魂】四暗刻チャンス！？　※切り抜き
 
 {{ youtube_thumbnail("yYbKcoAwZuk", 240, short=True) }}
+
+#### 【Cooking Simulator】チュロス作りダイジェスト　※切り抜き
+
+{{ youtube_thumbnail("DtltF4MsAOY", 240, short=True) }}
 
 #### 【恐怖耐性診断テスト】冷静すぎるおばけ退治　※切り抜き
 
@@ -58,6 +64,10 @@
 #### 【利用規約に同意したい】真剣にやろうとするもすぐ同意に失敗する様子　※切り抜き
 
 {{ youtube_thumbnail("b7-RFgmdx6g", 240, short=True) }}
+
+#### 【妹に運転を教える】AIに翻弄されケンカに発展……！？　※切り抜き
+
+{{ youtube_thumbnail("cjF9_KvHq0k", 240, short=True) }}
 
 #### gogh スクリーンショット
 

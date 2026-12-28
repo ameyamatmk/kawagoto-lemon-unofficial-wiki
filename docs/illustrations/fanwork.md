@@ -6,6 +6,14 @@
 
 ???+ note "展開"
 
+    ### 野々原雛桜：向日葵の教会と長い夏休み（2026/12/05）
+
+    {{ twitter("https://x.com/lemonmon017/status/2129110200041030047") }}
+
+    ### 白河ひより：D.C.4（2026/12/04）
+
+    {{ twitter("https://x.com/lemonmon017/status/2128844738237501881") }}
+
     ### クロ：さくら、もゆ。（2026/11/24）
 
     {{ twitter("https://x.com/lemonmon017/status/2125102126540218479") }}
