@@ -2,7 +2,7 @@
 
 {{ thumbnail_notice() }}
 
-- 7回
+- 8回
 - 2026/12/07 ～
 
 [:simple-youtube: 再生リスト](https://www.youtube.com/playlist?list=PLIHQvo1jsRxw){ .md-button }
@@ -19,3 +19,4 @@
 | 5 | {{ youtube_thumbnail("RLjBe6twPDU") }} | 2026/12/16 | MAPを頻繁に開けば迷子にならない！※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13111567) |
 | 6 | {{ youtube_thumbnail("y0ABw1NHW4k") }} | 2026/12/22 | 近距離スナイパーをやめたい※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13143099) |
 | 7 | {{ youtube_thumbnail("4nbNLM2KW_k") }} | 2026/12/23 | 焦るな、冷静になれレオン※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13147976) |
+| 8 | {{ youtube_thumbnail("hCx7wZuX5nE") }} | 2026/12/28 | アシュリー絶対守るマン※ネタバレあり | [:material-pencil:](https://lemonmon017.fanbox.cc/posts/13178233) |

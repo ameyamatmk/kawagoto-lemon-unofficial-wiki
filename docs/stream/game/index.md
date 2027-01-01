@@ -26,7 +26,7 @@
 | {{ youtube_thumbnail("6rM3RR9E_EQ") }} | [ミカクテイ事件の観測者-Demons'Timeline-](mikakutei-jiken.md) | 完結<br>全6回 | 2026/05/18 ～ 2026/06/03 |
 | {{ youtube_thumbnail("t4jEvAUmFF0") }} | [クロノ・トリガー](chrono-trigger.md) | 完結<br>全17回 | 2026/06/15 ～ 2026/11/02 |
 | {{ youtube_thumbnail("IJWHFBGoRtA") }} | [魔法少女ノ魔女裁判](manosaba.md) | 完結<br>全21回 | 2026/08/18 ～ 2026/11/28 |
-| {{ youtube_thumbnail("_LY_Hf6mTCc") }} | [BIOHAZARD RE:4](biohazard-re4.md) | 進行中<br>7回 | 2026/12/07 ～ |
+| {{ youtube_thumbnail("_LY_Hf6mTCc") }} | [BIOHAZARD RE:4](biohazard-re4.md) | 進行中<br>8回 | 2026/12/07 ～ |
 
 ## 単発ゲーム
 

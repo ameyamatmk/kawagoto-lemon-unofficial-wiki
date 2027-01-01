@@ -75,6 +75,9 @@ nav:
   - 概要:
       - プロフィール: profile.md
       - 活動年表: history.md
+  - 配信カレンダー:
+      - 2026年: calendar/2026.md
+      - 2025年: calendar/2025.md
   - イラスト:
       - 自画像: illustrations/portrait.md
       - お絵かき: illustrations/fanwork.md
